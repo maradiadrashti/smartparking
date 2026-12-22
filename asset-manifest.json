@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smartparking/static/css/main.cbd8cfe4.css",
+    "main.js": "/smartparking/static/js/main.9122ff6c.js",
+    "static/js/453.466957c0.chunk.js": "/smartparking/static/js/453.466957c0.chunk.js",
+    "index.html": "/smartparking/index.html",
+    "main.cbd8cfe4.css.map": "/smartparking/static/css/main.cbd8cfe4.css.map",
+    "main.9122ff6c.js.map": "/smartparking/static/js/main.9122ff6c.js.map",
+    "453.466957c0.chunk.js.map": "/smartparking/static/js/453.466957c0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cbd8cfe4.css",
+    "static/js/main.9122ff6c.js"
+  ]
+}
