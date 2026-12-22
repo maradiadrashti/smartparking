@@ -99,7 +99,7 @@ export const ParkingLotSvgMap: React.FC<ParkingLotSvgMapProps> = ({
 
           {/* Exact concrete lot background with horizontal red/white lane dividers, yellow stall lines, right trees, and ENTRY arrow */}
           <image
-            href="/lot-clean.jpg"
+            href={`${process.env.PUBLIC_URL}/lot-clean.jpg`}
             x="0"
             y="0"
             width="1000"

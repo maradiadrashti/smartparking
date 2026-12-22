@@ -67,6 +67,7 @@ Every slot in `src/data/parkingSlots.json` carries `zone`, `row`, `col`, `aisleS
 
 ```text
 smart-parking-system/
+├── .github/workflows/deploy.yml
 ├── README.md
 ├── package.json
 ├── public/
@@ -148,3 +149,11 @@ npx react-scripts test --watchAll=false
 ```bash
 npm run build
 ```
+
+### Deploy to GitHub Pages
+
+```bash
+npm run deploy
+```
+
+In your GitHub repository **Settings → Pages**, set **Source** to **Deploy from a branch** and select **`gh-pages`** (`/ (root)`). Live URL: [https://maradiadrashti.github.io/smartparking](https://maradiadrashti.github.io/smartparking).
